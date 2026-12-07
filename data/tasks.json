@@ -1,0 +1,35 @@
+[
+  {
+    "id": "a1b2c3d4-0001-4000-8000-000000000001",
+    "title": "Backend klasör yapısını kur",
+    "description": "Express projesi için routes, controllers, services ve middlewares klasörlerini oluştur.",
+    "status": "completed",
+    "priority": "high",
+    "assignee": "musa",
+    "dueDate": "2026-12-01",
+    "createdAt": "2026-11-28T09:00:00.000Z",
+    "updatedAt": "2026-11-30T15:20:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0002-4000-8000-000000000002",
+    "title": "Logger middleware yaz",
+    "description": "Tüm isteklerin method, endpoint ve zaman bilgisini kaydeden backend middleware'i.",
+    "status": "in-progress",
+    "priority": "medium",
+    "assignee": "zeliha",
+    "dueDate": "2026-12-10",
+    "createdAt": "2026-11-29T10:30:00.000Z",
+    "updatedAt": "2026-12-02T11:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0003-4000-8000-000000000003",
+    "title": "Postman koleksiyonu hazırla",
+    "description": "CRUD endpoint'leri için örnek istekleri içeren test koleksiyonu.",
+    "status": "pending",
+    "priority": "low",
+    "assignee": "ayse",
+    "dueDate": null,
+    "createdAt": "2026-12-01T08:15:00.000Z",
+    "updatedAt": "2026-12-01T08:15:00.000Z"
+  }
+]
