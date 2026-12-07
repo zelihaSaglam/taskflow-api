@@ -17,7 +17,7 @@ Görev oluşturma, listeleme, detay görüntüleme, güncelleme ve silme (CRUD) 
 
 ```bash
 # 1. Projeyi indir
-git clone https://github.com/<kullanici-adi>/taskflow-api.git
+git clone https://github.com/zelihaSaglam/taskflow-api.git
 cd taskflow-api
 
 # 2. Bağımlılıkları kur
@@ -164,6 +164,8 @@ Filtreler birlikte de kullanılabilir: `GET /tasks?status=pending&priority=high&
 2. Postman → **Import** → `postman/TaskFlow.postman_collection.json`.
 3. **Zorunlu CRUD** klasöründeki istekleri **1 → 5** sırasıyla çalıştırın.
    "1. Görev Ekle" isteği, oluşan görevin id'sini otomatik olarak kaydeder; sonraki istekler bu id'yi kullanır.
+4. Silme işleminden sonra **3. Görev Detayı** isteğini tekrar çalıştırın → görev artık olmadığı için `404 Not Found` döner.
+5. Tüm istekler Logger tarafından terminale ve `logs/requests.log` dosyasına yazılır.
 
 ### Test Ekran Görüntüleri
 
@@ -175,6 +177,8 @@ Filtreler birlikte de kullanılabilir: `GET /tasks?status=pending&priority=high&
 | Görev güncelleme (PATCH) | ![PATCH](screenshots/04-update-patch.png) |
 | Görev güncelleme (PUT) | ![PUT](screenshots/05-update-put.png) |
 | Görev silme | ![Silme](screenshots/06-delete.png) |
+| Logger çıktısı (terminal) | ![Logger](screenshots/07-logger.png) |
+| Hata durumu — silinmiş görev (404) | ![404](screenshots/08-not-found.png) |
 
 ---
 
